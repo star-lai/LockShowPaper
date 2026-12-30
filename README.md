@@ -1,5 +1,9 @@
 # LockShowPaper（LSP）— 自由锁屏壁纸/视频替换
 
+![三屏锁屏效果](docs/demo-triple-screen.jpg)
+
+![设置界面](docs/settings-ui.png)
+
 ## 痛点
 
 Win11 锁屏状态下，副屏是黑的：没有壁纸，也没有任何设置项能改。主屏有锁屏图，副屏一片漆黑，多屏桌面锁屏瞬间破相。微软不给这个选项，那就自己做一个。
