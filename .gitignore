@@ -1,0 +1,26 @@
+# build output
+bin/
+obj/
+*.exe
+*.pdb
+*.log
+
+# local runtime config / data (never commit machine-specific files)
+config.json
+layout.json
+
+# self-provided media / assets
+scenery/
+bg-default.jpg
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# backups / archives
+*.bak
+*.bak-*
+*.bak_*
+*.backup
+*.zip

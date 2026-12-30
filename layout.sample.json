@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "drawOnPrimary": false,
+  "holeOnClick": true,
+  "uiBg": "",
+  "hole": { "x": -1, "y": 0, "w": 0, "h": 0 },
+  "groups": {},
+  "screens": {
+    "\\\\.\\DISPLAY1": {
+      "enabled": true,
+      "mode": "file",
+      "source": "demo.mp4",
+      "group": "",
+      "fps": 30,
+      "fit": "cover",
+      "offx": 0,
+      "offy": 0
+    }
+  }
+}
